@@ -1,0 +1,7 @@
+*.fbx
+*.glb
+*.gltf
+*.bin
+*.uasset
+*.blend
+export-report.json
