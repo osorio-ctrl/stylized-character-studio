@@ -1,0 +1,12 @@
+{
+  "source_fbx_in_zip": 2166,
+  "library_entries": 2161,
+  "retargeted": 2159,
+  "incompatible_face_only": 2,
+  "sampled_motion_checks": {"samples_per_clip": 6, "passed": 2135, "requires_review": 24, "non_finite_vertices": 0},
+  "motion_matching": {"indexed_clips": 993, "clips_with_root_travel": 945, "indexed_frames": 46721, "runtime_search_interval_seconds": 0.15, "runtime_input_checks": ["neutral search selected idle", "forward key selected different clip and nonzero time", "right key selected a direction-changing clip"]},
+  "procedural_preview": {"joint_limit_controls": 49, "left_right_step_controls": true, "left_right_hand_target": true, "tested_right_hand_and_step_residual_world_units": 0.068},
+  "master_sha256": "573A78C288BD0B4C9FC2E904C76D0C68DB74E4EB5A33DEDF9B19FDC01C012908",
+  "master_exactly_preserved": true,
+  "limitations": ["The 24 flagged clips do not enter motion matching; manual visual review or corrective retargeting is needed.", "The six sampled poses are a strain/finite/scale gate, not exhaustive per-frame self-intersection QA.", "Procedural reach and fixed-step IK are demonstrated; continuous foot locking, collision-aware whole-body balance, and anatomical polish for all extreme poses remain incomplete.", "The animation data and derived motion index remain on the user's machine and are not part of the public repository."]
+}
