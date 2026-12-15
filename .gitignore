@@ -5,3 +5,11 @@
 *.uasset
 *.blend
 export-report.json
+node_modules/
+dist/
+local-motion*/
+*.log
+!blender/chibi-master.blend
+!studio/public/models/chibi-master-quads-low.glb
+!studio/public/models/chibi-master-quads.glb
+!studio/public/models/chibi-master-quads-preview.glb
